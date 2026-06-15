@@ -1,0 +1,103 @@
+:root{
+    --font:"Bungee", sans-serif;
+    --Content_font:"Bricolage Grotesque", sans-serif;;
+}
+#Heading img{
+    width: 100%;
+    height: 150px;
+    box-shadow: 0 10px  18px  ;
+
+}
+#Heading{
+    border-bottom: 2px solid gold;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+body{
+    margin: 0;
+    background-image: url(https://wallpapers.com/images/hd/anime-scenery-4k-1536-x-2048-asts2voqk755p3tz.jpg);
+}
+p{
+    margin: 5px;
+    border-radius: 5px;
+    background-color: burlywood;
+    font-family: var(--Content_font);
+}
+h2{
+    color: gold;
+    text-shadow: 2px 3px 1px darkblue, -2px -2px 1px white;
+    background-color: darkgoldenrod;
+    padding: 5px;
+    border-radius: 5px;
+    font-family: var(--font);
+}
+.section1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.section2{
+    display: flex;
+    justify-content: space-evenly;
+}
+.section3{
+    display: flex;
+    justify-content: space-evenly;
+}
+.card{
+    padding: 5px;
+    border: 4px solid goldenrod;
+    background-image: url(./images/background.png);
+    border-radius: 10px;
+    width: 400px;
+    height: 450px;
+    margin: 20px;
+    box-shadow: 10px 10px 25px rgb(0, 0, 0);
+}
+.card:hover{
+    cursor: pointer;
+    box-shadow: 0 0 0;
+}
+.normal{
+    display: flex;
+    /* padding: 10px; */
+    border-radius: 8px;
+    height: 50%;
+    width: 100%;
+    /* background-color: blue; */
+}
+.normal img{
+    width: 50%;
+    height: 100%;
+    border: 2px solid darkgoldenrod;
+    box-shadow: 10px 10px 10px;
+    border-radius: 8px;
+    z-index: 100;
+}
+.normal h2,p{
+    padding: 10px;
+    z-index: 1;
+}
+.evolved img{
+    width: 50%;
+    height: 100%;
+    border: 2px solid darkgoldenrod;
+    box-shadow: -10px -10px 10px;
+    border-radius: 8px;
+    z-index: 100;
+}
+.evolved h2,p{
+    padding: 10px;
+    z-index: 1;
+}
+.evolved{
+     display: flex;
+    border-radius: 8px;
+    /* padding: 10px; */
+    border-radius: 8px;
+    height: 50%;
+    width: 100%;
+    /* background-color: rgb(255, 2, 2); */
+}
